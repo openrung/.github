@@ -27,6 +27,24 @@ broker matches clients with healthy relays — it is a control plane only and
 never carries user traffic. The design is similar in spirit to Tor's
 [Snowflake](https://snowflake.torproject.org/).
 
+## Get OpenRung
+
+All downloads are free and always will be — no account required.
+
+| Platform | Download |
+| --- | --- |
+| Android | [APK (latest release)](https://github.com/openrung/openrung-mobile-app/releases/latest/download/openrung-android.apk) |
+| iOS | In beta — [request a TestFlight invite](https://openrung.org/#download) |
+| macOS (Apple silicon) | [OpenRung-macos-arm64.zip](https://github.com/openrung/openrung/releases/latest/download/OpenRung-macos-arm64.zip) |
+| Windows | [OpenRung-windows-amd64.zip](https://github.com/openrung/openrung/releases/latest/download/OpenRung-windows-amd64.zip) |
+| Linux | [OpenRung-linux-x86_64.tar.gz](https://github.com/openrung/openrung/releases/latest/download/OpenRung-linux-x86_64.tar.gz) |
+
+**On Telegram** — if GitHub or openrung.org are blocked where you are:
+[**@openrung_bot**](https://t.me/openrung_bot) sends you the latest downloads
+directly in chat (English · Русский · فارسی · 中文), and
+[**@openrung_official**](https://t.me/openrung_official) posts updates and
+mirror links.
+
 ## Projects
 
 | Repository | What it is |
