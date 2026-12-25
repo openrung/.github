@@ -33,8 +33,8 @@ All downloads are free and always will be — no account required.
 
 | Platform | Download |
 | --- | --- |
-| Android | [APK (latest release)](https://github.com/openrung/openrung-mobile-app/releases/latest/download/openrung-android.apk) |
-| iOS | In beta — [request a TestFlight invite](https://openrung.org/#download) |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.openrung.mobile) or [APK (latest release)](https://github.com/openrung/openrung-mobile-app/releases/latest/download/openrung-android.apk) |
+| iPhone and iPad | [App Store](https://apps.apple.com/app/id6791778805) |
 | macOS (Apple silicon) | [OpenRung-macos-arm64.zip](https://github.com/openrung/openrung/releases/latest/download/OpenRung-macos-arm64.zip) |
 | Windows | [OpenRung-windows-amd64.zip](https://github.com/openrung/openrung/releases/latest/download/OpenRung-windows-amd64.zip) |
 | Linux | [OpenRung-linux-x86_64.tar.gz](https://github.com/openrung/openrung/releases/latest/download/OpenRung-linux-x86_64.tar.gz) |
@@ -51,6 +51,7 @@ mirror links.
 | --- | --- |
 | [openrung](https://github.com/openrung/openrung) | The core network: broker, relay, relay hub, desktop clients, and deployment tooling (Go) |
 | [openrung-mobile-app](https://github.com/openrung/openrung-mobile-app) | The OpenRung mobile app for iOS and Android — full-device VPN routing (React Native) |
+| [openrung-sdk](https://github.com/openrung/openrung-sdk) | An SDK for Android and iOS that lets another app reach its own servers through OpenRung relays when they are blocked (pre-release) |
 
 ## How you can help
 
@@ -63,9 +64,16 @@ mirror links.
 - 🧪 **Test from real networks.** Reports from censored networks are the most
   valuable contribution — [open an issue](https://github.com/openrung/openrung/issues)
   with what worked and what didn't.
-- 🛠️ **Contribute code.** Both repositories accept contributions under
-  GPL-3.0-or-later with a DCO sign-off. See each repository's
-  `CONTRIBUTING.md`.
+- 🛠️ **Contribute code.** Contributions need a DCO sign-off and take the
+  license of the files they touch: MPL-2.0 for the shared modules and the SDK,
+  GPL-3.0-or-later for the apps, the broker and the relays. The
+  [core](https://github.com/openrung/openrung/blob/main/CONTRIBUTING.md) and
+  [SDK](https://github.com/openrung/openrung-sdk/blob/main/CONTRIBUTING.md)
+  repositories explain how.
+- 💚 **Donate.** [Help pay for the relays](https://openrung.org/donate/).
+  Please don't donate if you live in mainland China, Iran, Russia or any other
+  place where a payment to us could put you at risk. The app stays free for
+  you.
 - ✉️ **Get in touch.** Questions, relay operators, testers:
   [admin@openrung.org](mailto:admin@openrung.org).
 
@@ -75,6 +83,7 @@ mirror links.
 - **Privacy first.** The broker never proxies user traffic, relay lists are
   Ed25519-signed, and our [privacy policy](https://openrung.org/privacy/) is
   public.
-- **Open source.** Everything we ship is GPL-3.0-or-later, built on excellent
+- **Open source.** The apps, the broker and the relays are GPL-3.0-or-later,
+  and the shared modules and the SDK are MPL-2.0. They are built on excellent
   projects like [Xray-core](https://github.com/XTLS/Xray-core) and
   [sing-box](https://github.com/SagerNet/sing-box).
